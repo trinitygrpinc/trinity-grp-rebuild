@@ -1,4 +1,6 @@
-﻿:root {
+﻿@import "tailwindcss";
+
+:root {
   /* Colors */
   --color-bg: #ffffff;
   --color-text: #111111;
