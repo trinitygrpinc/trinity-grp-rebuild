@@ -1,0 +1,5 @@
+﻿node_modules/
+.next/
+.env*
+ref/wix/*.png
+ref/wix/assets/

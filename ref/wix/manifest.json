@@ -1,0 +1,238 @@
+[
+  {
+    "route": "/",
+    "viewport": "desktop-1440",
+    "file": "ref/wix/home-desktop-1440.png",
+    "ok": true,
+    "title": "Home | Trinity Group Inc",
+    "finalUrl": "https://www.trinitygrpinc.com/",
+    "images": [
+      "https://static.wixstatic.com/media/fd8e41_78fb0cda9fd942749ef9da482902840d~mv2.jpg/v1/fill/w_884,h_682,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fd8e41_78fb0cda9fd942749ef9da482902840d~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_9d238445b70f450a9407cafec9085a4a~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_9992ae9d68c649ad82f4e2a34391a064~mv2.jpg/v1/fill/w_1004,h_1024,al_c,q_85,enc_avif,quality_auto/fd8e41_9992ae9d68c649ad82f4e2a34391a064~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_cea678c7d66a454bb82a117786ddc8cd~mv2.jpg/v1/crop/x_105,y_0,w_814,h_1024/fill/w_283,h_356,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Black%20business%20man.jpg",
+      "https://static.wixstatic.com/media/fd8e41_824e2bdfa0f14918a8a2797a60980f8c~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg/v1/fill/w_1024,h_472,al_c,q_85,enc_avif,quality_auto/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg/v1/fill/w_689,h_635,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_261d2bb28dc0472b9590f6e0c92e5fea~mv2.png/v1/fill/w_221,h_136,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/3inity%20-%20logo_dev%2Bconst-vertical%20(2)_edited.png",
+      "https://static.wixstatic.com/media/64a918_ecce71321e844673b977c572d915fa2b~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_ecce71321e844673b977c572d915fa2b~mv2.png",
+      "https://static.wixstatic.com/media/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png",
+      "https://static.wixstatic.com/media/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png",
+      "https://static.wixstatic.com/media/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png"
+    ]
+  },
+  {
+    "route": "/portfolio",
+    "viewport": "desktop-1440",
+    "file": "ref/wix/portfolio-desktop-1440.png",
+    "ok": true,
+    "title": "Portfolio | Trinity Group Inc",
+    "finalUrl": "https://www.trinitygrpinc.com/portfolio",
+    "images": [
+      "https://static.wixstatic.com/media/fd8e41_8867da661b8c4664bf39ee4718ce46c0~mv2.png/v1/fill/w_427,h_426,q_90,enc_avif,quality_auto/fd8e41_8867da661b8c4664bf39ee4718ce46c0~mv2.png",
+      "https://static.wixstatic.com/media/fd8e41_f448f5d0203941da9cf7c4b7068ce9ca~mv2.jpg/v1/fill/w_427,h_360,q_90,enc_avif,quality_auto/fd8e41_f448f5d0203941da9cf7c4b7068ce9ca~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_8cc2daaed94f4bc8b1da9334c4aad4ce~mv2.jpeg/v1/fill/w_426,h_426,q_90,enc_avif,quality_auto/fd8e41_8cc2daaed94f4bc8b1da9334c4aad4ce~mv2.jpeg",
+      "https://static.wixstatic.com/media/fd8e41_02ed2df03e5e46b9a522fa07b9e4bd60~mv2.jpeg/v1/fill/w_427,h_426,q_90,enc_avif,quality_auto/fd8e41_02ed2df03e5e46b9a522fa07b9e4bd60~mv2.jpeg",
+      "https://static.wixstatic.com/media/fd8e41_4a343ccdfb9b4049832c96b3c8097235~mv2.jpeg/v1/fill/w_427,h_426,q_90,enc_avif,quality_auto/fd8e41_4a343ccdfb9b4049832c96b3c8097235~mv2.jpeg",
+      "https://static.wixstatic.com/media/fd8e41_28edad1e90d24f5ba5e5474ffa6e6d34~mv2.jpeg/v1/fill/w_426,h_426,q_90,enc_avif,quality_auto/fd8e41_28edad1e90d24f5ba5e5474ffa6e6d34~mv2.jpeg",
+      "https://static.wixstatic.com/media/fd8e41_2363bfbd9f1e449ebee205324a32238a~mv2.png/v1/fill/w_427,h_426,q_90,enc_avif,quality_auto/fd8e41_2363bfbd9f1e449ebee205324a32238a~mv2.png",
+      "https://static.wixstatic.com/media/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg/v1/fill/w_1024,h_472,al_c,q_85,enc_avif,quality_auto/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg/v1/fill/w_689,h_635,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_261d2bb28dc0472b9590f6e0c92e5fea~mv2.png/v1/fill/w_221,h_136,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/3inity%20-%20logo_dev%2Bconst-vertical%20(2)_edited.png",
+      "https://static.wixstatic.com/media/64a918_ecce71321e844673b977c572d915fa2b~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_ecce71321e844673b977c572d915fa2b~mv2.png",
+      "https://static.wixstatic.com/media/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png",
+      "https://static.wixstatic.com/media/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png",
+      "https://static.wixstatic.com/media/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png"
+    ]
+  },
+  {
+    "route": "/book-online",
+    "viewport": "desktop-1440",
+    "file": "ref/wix/book-online-desktop-1440.png",
+    "ok": true,
+    "title": "Contact | Trinity Group Inc",
+    "finalUrl": "https://www.trinitygrpinc.com/book-online",
+    "images": [
+      "https://static.wixstatic.com/media/fd8e41_879e3406127640c09db8ae845c4a356ff000.jpg/v1/fill/w_1280,h_444,al_c,q_85,usm_0.33_1.00_0.00,enc_avif,quality_auto/fd8e41_879e3406127640c09db8ae845c4a356ff000.jpg",
+      "https://static.wixstatic.com/media/9f3b705350c4415c965e09ba54aff41d.jpg/v1/fill/w_121,h_121,al_c,q_80,enc_avif,quality_auto/pierre-chatel-innocenti-Lk-nu_hX6ms-unsplash%202.jpg",
+      "https://static.wixstatic.com/media/ce9daa522fe448c9ba22690052f8410d.jpg/v1/fill/w_121,h_121,al_c,q_80,enc_avif,quality_auto/hugo-l-casanova-UTLQ3icUT7g-unsplash_edited.jpg",
+      "https://static.wixstatic.com/media/543f9c45f4b569d833b05d54f0436fa8.jpg/v1/fill/w_121,h_121,al_c,q_80,enc_avif,quality_auto/pierre-chatel-innocenti-muMR2IhCbZ0-unsplash.jpg",
+      "https://static.wixstatic.com/media/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg/v1/fill/w_1024,h_472,al_c,q_85,enc_avif,quality_auto/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg/v1/fill/w_689,h_635,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_261d2bb28dc0472b9590f6e0c92e5fea~mv2.png/v1/fill/w_221,h_136,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/3inity%20-%20logo_dev%2Bconst-vertical%20(2)_edited.png",
+      "https://static.wixstatic.com/media/64a918_ecce71321e844673b977c572d915fa2b~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_ecce71321e844673b977c572d915fa2b~mv2.png",
+      "https://static.wixstatic.com/media/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png",
+      "https://static.wixstatic.com/media/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png",
+      "https://static.wixstatic.com/media/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png"
+    ]
+  },
+  {
+    "route": "/blank",
+    "viewport": "desktop-1440",
+    "file": "ref/wix/blank-desktop-1440.png",
+    "ok": true,
+    "title": "Privacy Policy | Trinity Group Inc",
+    "finalUrl": "https://www.trinitygrpinc.com/blank",
+    "images": [
+      "https://static.wixstatic.com/media/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg/v1/fill/w_1024,h_472,al_c,q_85,enc_avif,quality_auto/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg/v1/fill/w_689,h_635,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_261d2bb28dc0472b9590f6e0c92e5fea~mv2.png/v1/fill/w_221,h_136,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/3inity%20-%20logo_dev%2Bconst-vertical%20(2)_edited.png",
+      "https://static.wixstatic.com/media/64a918_ecce71321e844673b977c572d915fa2b~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_ecce71321e844673b977c572d915fa2b~mv2.png",
+      "https://static.wixstatic.com/media/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png",
+      "https://static.wixstatic.com/media/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png",
+      "https://static.wixstatic.com/media/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png"
+    ]
+  },
+  {
+    "route": "/blank-2",
+    "viewport": "desktop-1440",
+    "file": "ref/wix/blank-2-desktop-1440.png",
+    "ok": true,
+    "title": "Terms & Conditions | Trinity Group Inc",
+    "finalUrl": "https://www.trinitygrpinc.com/blank-2",
+    "images": [
+      "https://static.wixstatic.com/media/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg/v1/fill/w_1024,h_472,al_c,q_85,enc_avif,quality_auto/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg/v1/fill/w_689,h_635,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_261d2bb28dc0472b9590f6e0c92e5fea~mv2.png/v1/fill/w_221,h_136,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/3inity%20-%20logo_dev%2Bconst-vertical%20(2)_edited.png",
+      "https://static.wixstatic.com/media/64a918_ecce71321e844673b977c572d915fa2b~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_ecce71321e844673b977c572d915fa2b~mv2.png",
+      "https://static.wixstatic.com/media/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png",
+      "https://static.wixstatic.com/media/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png",
+      "https://static.wixstatic.com/media/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png"
+    ]
+  },
+  {
+    "route": "/blank-3",
+    "viewport": "desktop-1440",
+    "file": "ref/wix/blank-3-desktop-1440.png",
+    "ok": true,
+    "title": "Refund Policy | Trinity Group Inc",
+    "finalUrl": "https://www.trinitygrpinc.com/blank-3",
+    "images": [
+      "https://static.wixstatic.com/media/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg/v1/fill/w_1024,h_472,al_c,q_85,enc_avif,quality_auto/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg/v1/fill/w_689,h_635,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_261d2bb28dc0472b9590f6e0c92e5fea~mv2.png/v1/fill/w_221,h_136,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/3inity%20-%20logo_dev%2Bconst-vertical%20(2)_edited.png",
+      "https://static.wixstatic.com/media/64a918_ecce71321e844673b977c572d915fa2b~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_ecce71321e844673b977c572d915fa2b~mv2.png",
+      "https://static.wixstatic.com/media/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png",
+      "https://static.wixstatic.com/media/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png",
+      "https://static.wixstatic.com/media/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png"
+    ]
+  },
+  {
+    "route": "/",
+    "viewport": "mobile-390",
+    "file": "ref/wix/home-mobile-390.png",
+    "ok": true,
+    "title": "Home | Trinity Group Inc",
+    "finalUrl": "https://www.trinitygrpinc.com/",
+    "images": [
+      "https://static.wixstatic.com/media/fd8e41_78fb0cda9fd942749ef9da482902840d~mv2.jpg/v1/fill/w_637,h_682,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fd8e41_78fb0cda9fd942749ef9da482902840d~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_9d238445b70f450a9407cafec9085a4a~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_9992ae9d68c649ad82f4e2a34391a064~mv2.jpg/v1/fill/w_684,h_1024,al_c,q_85,enc_avif,quality_auto/fd8e41_9992ae9d68c649ad82f4e2a34391a064~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_cea678c7d66a454bb82a117786ddc8cd~mv2.jpg/v1/crop/x_105,y_0,w_814,h_1024/fill/w_283,h_356,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Black%20business%20man.jpg",
+      "https://static.wixstatic.com/media/fd8e41_824e2bdfa0f14918a8a2797a60980f8c~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg/v1/fill/w_980,h_636,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg/v1/fill/w_489,h_635,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_261d2bb28dc0472b9590f6e0c92e5fea~mv2.png/v1/fill/w_221,h_136,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/3inity%20-%20logo_dev%2Bconst-vertical%20(2)_edited.png",
+      "https://static.wixstatic.com/media/64a918_ecce71321e844673b977c572d915fa2b~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_ecce71321e844673b977c572d915fa2b~mv2.png",
+      "https://static.wixstatic.com/media/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png",
+      "https://static.wixstatic.com/media/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png",
+      "https://static.wixstatic.com/media/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png"
+    ]
+  },
+  {
+    "route": "/portfolio",
+    "viewport": "mobile-390",
+    "file": "ref/wix/portfolio-mobile-390.png",
+    "ok": true,
+    "title": "Portfolio | Trinity Group Inc",
+    "finalUrl": "https://www.trinitygrpinc.com/portfolio",
+    "images": [
+      "https://static.wixstatic.com/media/fd8e41_8867da661b8c4664bf39ee4718ce46c0~mv2.png/v1/fill/w_273,h_273,q_90,enc_avif,quality_auto/fd8e41_8867da661b8c4664bf39ee4718ce46c0~mv2.png",
+      "https://static.wixstatic.com/media/fd8e41_f448f5d0203941da9cf7c4b7068ce9ca~mv2.jpg/v1/fill/w_274,h_273,q_90,enc_avif,quality_auto/fd8e41_f448f5d0203941da9cf7c4b7068ce9ca~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_8cc2daaed94f4bc8b1da9334c4aad4ce~mv2.jpeg/v1/fill/w_273,h_273,q_90,enc_avif,quality_auto/fd8e41_8cc2daaed94f4bc8b1da9334c4aad4ce~mv2.jpeg",
+      "https://static.wixstatic.com/media/fd8e41_02ed2df03e5e46b9a522fa07b9e4bd60~mv2.jpeg/v1/fill/w_273,h_273,q_90,enc_avif,quality_auto/fd8e41_02ed2df03e5e46b9a522fa07b9e4bd60~mv2.jpeg",
+      "https://static.wixstatic.com/media/fd8e41_4a343ccdfb9b4049832c96b3c8097235~mv2.jpeg/v1/fill/w_274,h_273,q_90,enc_avif,quality_auto/fd8e41_4a343ccdfb9b4049832c96b3c8097235~mv2.jpeg",
+      "https://static.wixstatic.com/media/fd8e41_28edad1e90d24f5ba5e5474ffa6e6d34~mv2.jpeg/v1/fill/w_273,h_273,q_90,enc_avif,quality_auto/fd8e41_28edad1e90d24f5ba5e5474ffa6e6d34~mv2.jpeg",
+      "https://static.wixstatic.com/media/fd8e41_2363bfbd9f1e449ebee205324a32238a~mv2.png/v1/fill/w_273,h_273,q_90,enc_avif,quality_auto/fd8e41_2363bfbd9f1e449ebee205324a32238a~mv2.png",
+      "https://static.wixstatic.com/media/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg/v1/fill/w_980,h_636,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg/v1/fill/w_489,h_635,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_261d2bb28dc0472b9590f6e0c92e5fea~mv2.png/v1/fill/w_221,h_136,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/3inity%20-%20logo_dev%2Bconst-vertical%20(2)_edited.png",
+      "https://static.wixstatic.com/media/64a918_ecce71321e844673b977c572d915fa2b~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_ecce71321e844673b977c572d915fa2b~mv2.png",
+      "https://static.wixstatic.com/media/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png",
+      "https://static.wixstatic.com/media/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png",
+      "https://static.wixstatic.com/media/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png"
+    ]
+  },
+  {
+    "route": "/book-online",
+    "viewport": "mobile-390",
+    "file": "ref/wix/book-online-mobile-390.png",
+    "ok": true,
+    "title": "Contact | Trinity Group Inc",
+    "finalUrl": "https://www.trinitygrpinc.com/book-online",
+    "images": [
+      "https://static.wixstatic.com/media/fd8e41_879e3406127640c09db8ae845c4a356ff000.jpg/v1/fill/w_980,h_500,al_c,q_85,usm_0.33_1.00_0.00,enc_avif,quality_auto/fd8e41_879e3406127640c09db8ae845c4a356ff000.jpg",
+      "https://static.wixstatic.com/media/9f3b705350c4415c965e09ba54aff41d.jpg/v1/fill/w_121,h_121,al_c,q_80,enc_avif,quality_auto/pierre-chatel-innocenti-Lk-nu_hX6ms-unsplash%202.jpg",
+      "https://static.wixstatic.com/media/ce9daa522fe448c9ba22690052f8410d.jpg/v1/fill/w_121,h_121,al_c,q_80,enc_avif,quality_auto/hugo-l-casanova-UTLQ3icUT7g-unsplash_edited.jpg",
+      "https://static.wixstatic.com/media/543f9c45f4b569d833b05d54f0436fa8.jpg/v1/fill/w_121,h_121,al_c,q_80,enc_avif,quality_auto/pierre-chatel-innocenti-muMR2IhCbZ0-unsplash.jpg",
+      "https://static.wixstatic.com/media/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg/v1/fill/w_980,h_636,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg/v1/fill/w_489,h_635,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_261d2bb28dc0472b9590f6e0c92e5fea~mv2.png/v1/fill/w_221,h_136,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/3inity%20-%20logo_dev%2Bconst-vertical%20(2)_edited.png",
+      "https://static.wixstatic.com/media/64a918_ecce71321e844673b977c572d915fa2b~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_ecce71321e844673b977c572d915fa2b~mv2.png",
+      "https://static.wixstatic.com/media/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png",
+      "https://static.wixstatic.com/media/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png",
+      "https://static.wixstatic.com/media/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png"
+    ]
+  },
+  {
+    "route": "/blank",
+    "viewport": "mobile-390",
+    "file": "ref/wix/blank-mobile-390.png",
+    "ok": true,
+    "title": "Privacy Policy | Trinity Group Inc",
+    "finalUrl": "https://www.trinitygrpinc.com/blank",
+    "images": [
+      "https://static.wixstatic.com/media/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg/v1/fill/w_980,h_636,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg/v1/fill/w_489,h_635,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_261d2bb28dc0472b9590f6e0c92e5fea~mv2.png/v1/fill/w_221,h_136,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/3inity%20-%20logo_dev%2Bconst-vertical%20(2)_edited.png",
+      "https://static.wixstatic.com/media/64a918_ecce71321e844673b977c572d915fa2b~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_ecce71321e844673b977c572d915fa2b~mv2.png",
+      "https://static.wixstatic.com/media/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png",
+      "https://static.wixstatic.com/media/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png",
+      "https://static.wixstatic.com/media/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png"
+    ]
+  },
+  {
+    "route": "/blank-2",
+    "viewport": "mobile-390",
+    "file": "ref/wix/blank-2-mobile-390.png",
+    "ok": true,
+    "title": "Terms & Conditions | Trinity Group Inc",
+    "finalUrl": "https://www.trinitygrpinc.com/blank-2",
+    "images": [
+      "https://static.wixstatic.com/media/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg/v1/fill/w_980,h_636,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg/v1/fill/w_489,h_635,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_261d2bb28dc0472b9590f6e0c92e5fea~mv2.png/v1/fill/w_221,h_136,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/3inity%20-%20logo_dev%2Bconst-vertical%20(2)_edited.png",
+      "https://static.wixstatic.com/media/64a918_ecce71321e844673b977c572d915fa2b~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_ecce71321e844673b977c572d915fa2b~mv2.png",
+      "https://static.wixstatic.com/media/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png",
+      "https://static.wixstatic.com/media/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png",
+      "https://static.wixstatic.com/media/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png"
+    ]
+  },
+  {
+    "route": "/blank-3",
+    "viewport": "mobile-390",
+    "file": "ref/wix/blank-3-mobile-390.png",
+    "ok": true,
+    "title": "Refund Policy | Trinity Group Inc",
+    "finalUrl": "https://www.trinitygrpinc.com/blank-3",
+    "images": [
+      "https://static.wixstatic.com/media/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg/v1/fill/w_980,h_636,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg/v1/fill/w_489,h_635,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/fd8e41_0ea9635b20d946bc94b6af49cac60a3e~mv2.jpg",
+      "https://static.wixstatic.com/media/fd8e41_261d2bb28dc0472b9590f6e0c92e5fea~mv2.png/v1/fill/w_221,h_136,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/3inity%20-%20logo_dev%2Bconst-vertical%20(2)_edited.png",
+      "https://static.wixstatic.com/media/64a918_ecce71321e844673b977c572d915fa2b~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_ecce71321e844673b977c572d915fa2b~mv2.png",
+      "https://static.wixstatic.com/media/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/64a918_b802763ffe1b4e9292c9d7f1605587fb~mv2.png",
+      "https://static.wixstatic.com/media/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_eeae1c6722bf4f14a618685f82a5e91f~mv2.png",
+      "https://static.wixstatic.com/media/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png/v1/fill/w_22,h_22,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e2a49_4dfa4833c09a4a259cb9fadd7d91000b~mv2.png"
+    ]
+  }
+]

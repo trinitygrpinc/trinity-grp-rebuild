@@ -1,0 +1,11 @@
+{
+  "baseUrl": "https://www.trinitygrpinc.com",
+  "routes": [
+    "/",
+    "/portfolio",
+    "/book-online",
+    "/blank",
+    "/blank-2",
+    "/blank-3"
+  ]
+}
