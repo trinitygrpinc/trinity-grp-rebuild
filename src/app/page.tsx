@@ -15,8 +15,8 @@ export default function HomePage() {
       </section>
 
       {/* Split Hero Section */}
-      <section className="grid grid-cols-1 md:grid-cols-2 min-h-[600px]">
-        <div className="relative min-h-[400px]">
+      <section className="grid grid-cols-1 md:grid-cols-2 min-h-[500px] max-h-[700px]">
+        <div className="relative min-h-[400px] h-full">
           <Image
             src={siteMedia.heroConstruction}
             alt="Construction and planning"
