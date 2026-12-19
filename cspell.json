@@ -1,0 +1,15 @@
+{
+  "version": "0.2",
+  "words": [
+    "3inity",
+    "Trinity",
+    "Hartford",
+    "Charlotte",
+    "trinitygrpinc"
+  ],
+  "ignorePaths": [
+    "**/node_modules/**",
+    "**/.git/**",
+    "**/.next/**"
+  ]
+}
