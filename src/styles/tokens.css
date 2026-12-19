@@ -1,0 +1,14 @@
+﻿:root {
+  /* Colors */
+  --color-bg: #ffffff;
+  --color-text: #000000;
+  --color-primary: #333333;
+
+  /* Typography */
+  --font-sans: 'Inter', sans-serif;
+
+  /* Layout */
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+}
