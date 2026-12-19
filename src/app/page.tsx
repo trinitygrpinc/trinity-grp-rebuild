@@ -6,7 +6,8 @@ import { siteMedia } from "../data/site-media";
 
 export default function HomePage() {
   return (
-    <div className="flex flex-col min-h-screen">
+    <div className="flex flex-col min-h-screen border-4 border-emerald-500">
+      <div className="bg-emerald-500 text-white text-xs font-bold px-2 py-1 uppercase tracking-widest text-center">Route: /</div>
       <Header />
 
       {/* Terracotta Investing in Tomorrow Banner */}

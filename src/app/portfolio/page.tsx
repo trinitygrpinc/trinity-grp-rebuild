@@ -5,7 +5,8 @@ import Image from "next/image";
 
 export default function PortfolioPage() {
   return (
-    <div className="flex flex-col min-h-screen bg-[var(--color-terracotta)] text-white">
+    <div className="flex flex-col min-h-screen bg-[var(--color-terracotta)] text-white border-4 border-emerald-500">
+      <div className="bg-emerald-500 text-white text-xs font-bold px-2 py-1 uppercase tracking-widest text-center">Route: /portfolio</div>
       <Header />
       <main className="flex-1 py-16 px-6 max-w-7xl mx-auto w-full">
         <div className="text-center mb-16">

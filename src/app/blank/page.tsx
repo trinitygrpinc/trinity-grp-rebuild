@@ -3,7 +3,8 @@ import Footer from "../../components/layout/Footer";
 
 export default function PrivacyPolicyPage() {
   return (
-    <div className="flex flex-col min-h-screen bg-[var(--color-terracotta)] text-white">
+    <div className="flex flex-col min-h-screen bg-[var(--color-terracotta)] text-white border-4 border-emerald-500">
+      <div className="bg-emerald-500 text-white text-xs font-bold px-2 py-1 uppercase tracking-widest text-center">Route: /blank</div>
       <Header />
       <main className="flex-1 py-16 px-6 max-w-4xl mx-auto w-full">
         <h1 className="text-5xl font-bold mb-4">Privacy Policy</h1>
