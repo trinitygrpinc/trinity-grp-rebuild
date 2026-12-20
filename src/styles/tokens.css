@@ -1,17 +1,16 @@
 ﻿@import "tailwindcss";
 
 :root {
-  /* Colors */
+  /* Colors from Rebuild Spec */
   --color-bg: #ffffff;
-  --color-text: #111111;
-  --color-primary: #8a3b14; /* Rust/terracotta */
-  --color-terracotta: #8a3b14;
-  --color-terracotta-banner: #a04518;
-  --color-sand: #dfd6ce;
+  --color-text: #2d2522;
+  --color-primary: #b86346;
+  --color-terracotta: #b86346;
+  --color-terracotta-hover: #9e5137;
+  --color-terracotta-banner: #b86346;
+  --color-sand: #e8e3de;
   --color-sand-light: #f5f2ef;
-  --color-cobalt: #1d359e;
-  --color-dark-pill: #1a1a1a;
-  --color-card-bg: #dfd6ce;
+  --color-card-bg: #e8e3de;
   --color-muted: #666666;
   --color-border: #e0e0e0;
 

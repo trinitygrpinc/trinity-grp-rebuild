@@ -4,6 +4,7 @@ export const siteMedia = {
   heroConstruction: "/images/hero-construction.jpg",
   bannerBg: "/images/banner-bg.jpg",
   expertiseBg: "/images/expertise-bg.jpg",
+  executives: "/images/executives.jpg",
   portfolio: [
     "/images/portfolio-1.jpg",
     "/images/portfolio-2.jpg",

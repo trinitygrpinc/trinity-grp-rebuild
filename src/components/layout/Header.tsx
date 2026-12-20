@@ -25,7 +25,7 @@ export default function Header() {
           <Link
             key={item.href}
             href={item.href}
-            className="hover:text-[var(--color-primary)] transition-colors duration-base"
+            className="hover:text-[#b86346] transition-colors duration-base"
           >
             {item.name}
           </Link>

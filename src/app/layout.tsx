@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { MotionProvider } from "../motion/MotionProvider";
 import { SITE_CONFIG } from "../data/site-config";
-import "../styles/tokens.css";
+import "./globals.css";
 
 export const metadata: Metadata = {
   title: SITE_CONFIG.title,

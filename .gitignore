@@ -3,3 +3,9 @@
 .env*
 ref/wix/*.png
 ref/wix/assets/
+
+tsconfig.tsbuildinfo
+screenshots/
+extract-pw.mjs
+extract-site.mjs
+verify-site.mjs
