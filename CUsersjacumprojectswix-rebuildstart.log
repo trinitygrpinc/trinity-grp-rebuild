@@ -1,0 +1,7 @@
+$ next start "-p" "3005"
+▲ Next.js 16.5.3
+- Local:         http://localhost:3005
+- Network:       http://192.168.110.153:3005
+✓ Ready in 195ms
+✓ Running next.config took 19ms
+[ELIFECYCLE] Command failed with exit code -1.

@@ -1,5 +1,4 @@
 import Header from "../../components/layout/Header";
-import Footer from "../../components/layout/Footer";
 
 export default function BookOnlinePage() {
   return (
@@ -43,7 +42,6 @@ export default function BookOnlinePage() {
           </div>
         </section>
       </main>
-      <Footer />
     </div>
   );
 }

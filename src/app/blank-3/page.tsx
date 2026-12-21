@@ -1,5 +1,4 @@
 import Header from "../../components/layout/Header";
-import Footer from "../../components/layout/Footer";
 
 export default function RefundPolicyPage() {
   return (
@@ -14,7 +13,6 @@ export default function RefundPolicyPage() {
           </p>
         </div>
       </main>
-      <Footer />
     </div>
   );
 }

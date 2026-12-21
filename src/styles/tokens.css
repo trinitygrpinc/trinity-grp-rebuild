@@ -1,12 +1,16 @@
-﻿@import "tailwindcss";
-
-:root {
+﻿:root {
   /* Colors from Rebuild Spec */
   --color-bg: #ffffff;
   --color-text: #2d2522;
-  --color-primary: #b86346;
-  --color-terracotta: #b86346;
-  --color-terracotta-hover: #9e5137;
+  --color-ink: #111916;
+  --color-parchment: #F3EFE8;
+
+  /* Copper accents - sharpened */
+  --color-copper-dark: #C97346;      /* on dark (#111916) */
+  --color-copper-dark-hover: #E59A70; /* on dark (#111916) hover */
+  --color-copper-parchment: #8F4A27;  /* on parchment (#F3EFE8) */
+  --color-terracotta: #B86B43;
+  --color-terracotta-hover: #9E5D3A;
   --color-terracotta-banner: #b86346;
   --color-sand: #e8e3de;
   --color-sand-light: #f5f2ef;
@@ -16,6 +20,7 @@
 
   /* Typography */
   --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-cormorant-garamond), ui-serif, Georgia, serif;
   --text-xs: 0.75rem;
   --text-sm: 0.875rem;
   --text-base: 1rem;
