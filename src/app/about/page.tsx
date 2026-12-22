@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Header from "../../components/layout/Header";
 import TransformationReel from "../../components/TransformationReel";
 import PastProjectsSection from "../../components/PastProjectsSection";
+import AboutCardSection from "../../components/AboutCardSection";
 
 export const metadata: Metadata = {
   title: "About | 3inity Group Inc",
@@ -103,6 +104,9 @@ export default function AboutPage() {
 
         {/* Bottom Section — Past Projects */}
         <PastProjectsSection />
+
+        {/* Floating Parchment About/Contact Card */}
+        <AboutCardSection />
       </main>
     </div>
   );
