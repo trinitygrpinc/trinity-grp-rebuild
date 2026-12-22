@@ -30,12 +30,13 @@ export default function ContactCardSection() {
         src={BACKDROP_IMAGE_SRC}
         alt=""
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 h-full w-full object-cover object-center grayscale-[75%] brightness-[0.82] contrast-115"
+        className="pointer-events-none z-10 absolute inset-0 h-full w-full object-cover object-center grayscale-[75%] brightness-[0.82] contrast-115"
       />
 
       {/* Radial vignette overlay */}
       <div
-        className="pointer-events-none absolute inset-0"
+        aria-hidden="true"
+        className="pointer-events-none z-10 absolute inset-0"
         style={{
           background:
             "radial-gradient(circle at center, rgba(20,22,21,0.06) 0%, rgba(12,14,13,0.58) 100%)",
@@ -49,7 +50,7 @@ export default function ContactCardSection() {
         {/* Top row */}
         <div className="flex items-start justify-between gap-4">
           {/* Left: Italianno heading */}
-          <h2
+          <h1
             id="contact-card-heading"
             className={`${italianno.className} text-5xl font-normal leading-[0.88] text-[#111916] sm:text-6xl lg:text-[68px]`}
             style={{
@@ -58,14 +59,14 @@ export default function ContactCardSection() {
             }}
           >
             3inity Group Inc.
-          </h2>
+          </h1>
 
           {/* Right: Stacked "Let's Get To Work" */}
           <div
             className="pointer-events-none shrink-0 select-none pt-1 text-right text-[8.5px] font-medium uppercase leading-[1.45] tracking-[0.22em] text-[#111916]/85"
             aria-hidden="true"
           >
-            <div>Let’s</div>
+            <div>Let's</div>
             <div>Get</div>
             <div>To</div>
             <div>Work</div>
@@ -120,7 +121,7 @@ export default function ContactCardSection() {
 
             {/* Quote */}
             <blockquote className="text-[9.5px] font-medium tracking-[0.06em] text-[#535D58]">
-              “Keep going. No matter what.” — Reginald F. Lewis
+              "Keep going. No matter what." — Reginald F. Lewis
             </blockquote>
           </div>
 

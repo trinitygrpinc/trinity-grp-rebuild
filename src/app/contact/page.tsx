@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <div className="flex min-h-screen flex-col bg-[#111916] text-[#F3EFE8]">
+    <div className="flex min-h-screen flex-col">
       <Header />
 
       <main className="relative z-20">
