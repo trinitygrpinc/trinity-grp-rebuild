@@ -19,11 +19,11 @@ const inter = Inter({
   variable: "--font-inter",
 });
 
-export default function AboutCardSection() {
+export default function ContactCardSection() {
   return (
     <section
       className={`${inter.className} relative flex min-h-screen w-full items-center justify-center overflow-hidden bg-[#181A19] px-6 py-28 sm:px-14 sm:py-36 lg:py-44`}
-      aria-labelledby="about-card-heading"
+      aria-labelledby="contact-card-heading"
     >
       {/* Backdrop image layer */}
       <img
@@ -50,7 +50,7 @@ export default function AboutCardSection() {
         <div className="flex items-start justify-between gap-4">
           {/* Left: Italianno heading */}
           <h2
-            id="about-card-heading"
+            id="contact-card-heading"
             className={`${italianno.className} text-5xl font-normal leading-[0.88] text-[#111916] sm:text-6xl lg:text-[68px]`}
             style={{
               WebkitTextStroke: "0.7px #111916",
